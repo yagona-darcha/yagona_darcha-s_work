@@ -1,0 +1,23 @@
+* {
+    margin: 0;
+}
+
+.site {
+    width: 100%;
+    height: 1594px;
+    background-color: #ffffff;
+}
+
+.navbar {
+    width: 100%;
+    height: 540px;
+    opacity: 1;
+    background-image: linear-gradient(rgba(0, 0, 0, 0), #222222), url('./framer.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center; 
+}
+.box2{
+    position: relative;
+    top: 100px;
+}
